@@ -5,7 +5,7 @@
 [![Build Status](https://img.shields.io/github/actions/workflow/status/eXolnet/laravel-status/tests.yml?label=tests&style=flat-square)](https://github.com/eXolnet/laravel-status/actions?query=workflow%3Atests)
 [![Total Downloads](https://img.shields.io/packagist/dt/eXolnet/laravel-status.svg?style=flat-square)](https://packagist.org/packages/eXolnet/laravel-status)
 
-The eXolnet Laravel Status package extends the base features available in Laravel.
+Adds lightweight endpoints for uptime monitoring and checking which revision is deployed.
 
 ## Installation
 
